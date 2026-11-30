@@ -152,6 +152,9 @@ h3{font-size:17.5px;font-weight:600;line-height:1.5;margin:0;color:var(--text)}
 .status-badge{padding:2px 11px;background:var(--accent-soft);border-radius:999px;font-size:13.5px;font-weight:500;line-height:1.6;color:var(--accent);white-space:nowrap}
 .media-project{display:grid;grid-template-columns:minmax(0,32%) minmax(0,1fr);column-gap:24px;align-items:start}
 .media-project video{grid-column:1;grid-row:1/3;align-self:start;margin-top:4px;display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;background:#19171b}
+.media-project .video-crop{grid-column:1;grid-row:1/3;align-self:start;margin-top:4px;position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:12px;background:#19171b}
+/* The recording is a 1024×752 dashboard; the scene camera occupies x 0–512, y 304–592 (exactly 16:9). */
+.media-project .agent-view-crop video{position:absolute;left:0;top:-105.56%;width:200%;max-width:none;height:auto;aspect-ratio:auto;object-fit:fill;border-radius:0;margin:0}
 .media-project .entry-heading{grid-column:2;display:block}
 .media-project .project-details{grid-column:2;min-width:0}
 .media-project .project-details p:last-child a{font-weight:500}
@@ -230,7 +233,7 @@ html[lang="zh-CN"] .about-section p,html[lang="zh-CN"] .paper-description,html[l
   .paper-content h3{font-size:19px}
   .project-card{padding:18px}
   .media-project{grid-template-columns:minmax(0,1fr);row-gap:14px}
-  .media-project .entry-heading,.media-project .project-details,.media-project video{grid-column:1;grid-row:auto}
+  .media-project .entry-heading,.media-project .project-details,.media-project>video,.media-project .video-crop{grid-column:1;grid-row:auto}
   .entry-heading{flex-wrap:wrap;gap:2px 12px}
   .entry-body .entry-heading{flex-direction:column;gap:0}
   .experience-entry{grid-template-columns:52px minmax(0,1fr);gap:16px;align-items:start}
@@ -366,6 +369,19 @@ html[lang="zh-CN"] .about-section p,html[lang="zh-CN"] .paper-description,html[l
 
     <section id="projects" class="page-section" aria-labelledby="projects-title">
       <h2 id="projects-title"><span lang="en">Projects</span><span lang="zh-CN">研究项目</span></h2>
+      <article class="project-card media-project" id="b601-show-harness" aria-labelledby="b601-title">
+        <div class="entry-heading">
+          <h3 id="b601-title"><span lang="en">Show-Harness Pick-and-Place on reBot B601: Real-Robot Port and VLM Policy Fine-tuning</span><span lang="zh-CN">Show-Harness 机械臂抓放：B601 真机移植与视觉语言策略微调</span></h3>
+          <time datetime="2026-11">11 / 2026</time>
+        </div>
+        <div class="video-crop agent-view-crop"><video autoplay muted loop playsinline preload="auto" width="1024" height="752" poster="b601-hardware-grasp.jpg" src="b601-hardware-trial.mp4" aria-labelledby="b601-title"></video></div>
+        <div class="project-details">
+          <p><span lang="en">Ported the Show-Harness vision-language agent to a 6-DoF <strong>reBot B601-DM</strong> arm with scene and wrist cameras, mapping discrete actions to arm motion through inverse kinematics. The zero-shot agent completed 2 of 10 real-robot trials; 7 of the 8 failures occurred at grasping.</span><span lang="zh-CN">将 Show-Harness 视觉语言智能体接入六轴 <strong>reBot B601-DM</strong>，融合场景与腕部双视角观测，通过逆运动学把离散动作转换为机械臂运动。零样本策略在 10 次真机试验中完成 2 次抓放，8 次失败中有 7 次发生在抓取阶段。</span></p>
+          <p><span lang="en">Generated scripted pick-and-place demonstrations in MuJoCo, converted 50 training trajectories into 1,351 dual-view action samples, and LoRA-fine-tuned <strong>Qwen3.5-2B</strong> to predict the next action. In closed-loop simulation on 3 preset layouts, the policy grasped the cube 3/3 times and finished placement 2/3 times.</span><span lang="zh-CN">在 MuJoCo 中用几何脚本生成抓放示范，将 50 条训练轨迹转为 1,351 个双视角动作样本，用 LoRA 微调 <strong>Qwen3.5-2B</strong> 预测下一步动作。在 3 个预设仿真摆位上闭环评测，3/3 抓住方块，2/3 完成放置并自主结束。</span></p>
+          <p class="tech-stack">Show-Harness · Qwen3.5-2B · LoRA · MuJoCo · Inverse Kinematics</p>
+          <p class="project-links"><a href="https://github.com/keyao0121/rebot-b601-show-harness">GitHub</a><a href="b601-hardware-trial.mp4"><span lang="en">Real-robot trial (successful run)</span><span lang="zh-CN">真机试验录像（成功的一次）</span></a></p>
+        </div>
+      </article>
       <article class="project-card media-project" id="thinkwam-real-robot" aria-labelledby="thinkwam-robot-title">
         <div class="entry-heading">
           <h3 id="thinkwam-robot-title"><span lang="en">ThinkWAM Real-Robot Deployment (Galaxea A1Z)</span><span lang="zh-CN">ThinkWAM 真机部署（Galaxea A1Z）</span></h3>
