@@ -24,6 +24,7 @@
   --line:#e9e5ee;--line-2:#ddd6e6;
   --accent:#5e3f94;--accent-2:#7a5bb0;--accent-soft:#f1ebf9;--accent-line:#d9cbee;
   --gold:#9a6c1f;--gold-soft:#f8f0df;
+  --title:#1d6870;--title-hover:#5e3f94;
   --shadow:0 1px 2px #1f182a0a,0 8px 24px -12px #2a1d4426;
   --nav-bg:#fbfaf8d9;--figure-bg:#ffffff;
   --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
@@ -37,6 +38,7 @@
   --line:#2c2933;--line-2:#3a3643;
   --accent:#c3a6f0;--accent-2:#d4bff5;--accent-soft:#2a2336;--accent-line:#45395a;
   --gold:#e0b66a;--gold-soft:#2e2619;
+  --title:#86d0c6;--title-hover:#c3a6f0;
   --shadow:0 1px 2px #0006,0 10px 28px -14px #000c;
   --nav-bg:#141218d9;--figure-bg:#f4f2f7;
   color-scheme:dark;
@@ -94,7 +96,7 @@ html[lang="zh-CN"] .panel-label{letter-spacing:.14em}
 .page{min-width:0;padding-bottom:24px}
 .page-section{scroll-margin-top:84px;margin-top:64px}
 .page-section:first-child{margin-top:0}
-h2{display:flex;align-items:center;gap:18px;font-family:var(--serif);font-size:26px;font-weight:600;line-height:1.3;margin:0 0 24px;letter-spacing:-.015em;color:var(--text)}
+h2{display:flex;align-items:center;gap:18px;font-family:var(--serif);font-size:26px;font-weight:600;line-height:1.3;margin:0 0 24px;letter-spacing:-.015em;color:var(--accent)}
 h2::after{content:"";flex:1;height:1px;background:var(--line-2)}
 h3{font-size:17.5px;font-weight:600;line-height:1.5;margin:0;color:var(--text)}
 .section-note{font-size:14.5px;color:var(--muted);margin:-10px 0 18px}
@@ -125,8 +127,8 @@ h3{font-size:17.5px;font-weight:600;line-height:1.5;margin:0;color:var(--text)}
 .math-visual svg{display:block;width:100%;height:162px}
 .paper-content{display:flex;flex-direction:column}
 .paper-content h3{font-family:var(--serif);font-size:19.5px;font-weight:600;line-height:1.35;margin:0 0 10px;letter-spacing:-.005em}
-.paper-content h3 a{color:var(--text)}
-.paper-content h3 a:hover{color:var(--accent);text-decoration:none}
+.paper-content h3 a{color:var(--title)}
+.paper-content h3 a:hover{color:var(--title-hover);text-decoration:none}
 .authors{font-size:15.5px;line-height:1.65;margin:0 0 12px;color:var(--muted)}
 .authors strong{color:var(--text);font-weight:600;text-decoration:underline;text-decoration-color:var(--accent-line);text-decoration-thickness:2px;text-underline-offset:3px}
 .venue{order:-1;align-self:flex-start;font-size:13.5px;font-weight:600;letter-spacing:.03em;color:var(--muted);margin:0 0 12px;line-height:1.5;padding:2px 11px;border:1px solid var(--line-2);border-radius:999px}
@@ -134,9 +136,10 @@ h3{font-size:17.5px;font-weight:600;line-height:1.5;margin:0;color:var(--text)}
 .paper-card.featured .venue{color:var(--gold);background:var(--gold-soft);border-color:transparent}
 .paper-description{font-size:16px;color:var(--text-2);line-height:1.7;margin:0 0 14px}
 .paper-links{order:5;display:flex;flex-wrap:wrap;align-items:center;gap:7px;font-size:14.5px;line-height:1.5;margin:0}
-.paper-links a{padding:4px 13px;border:1px solid var(--line-2);border-radius:999px;color:var(--text-2);font-weight:500}
-.paper-links a:hover{border-color:var(--accent-line);background:var(--accent-soft);color:var(--accent);text-decoration:none}
-.paper-links>span[aria-hidden]{display:none}
+.link-btn{display:inline-flex;align-items:center;gap:6px;padding:4px 13px 4px 11px;border:1px solid var(--line-2);border-radius:999px;color:var(--text-2);font-size:14.5px;font-weight:500;line-height:1.5;background:var(--surface)}
+.link-btn:hover{border-color:var(--accent-line);background:var(--accent-soft);color:var(--accent);text-decoration:none}
+.link-btn .ic{width:15px;height:15px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.link-btn .ic.fill{fill:currentColor;stroke:none}
 .paper-links .doi{font-size:14px;color:var(--muted);overflow-wrap:anywhere;padding-left:4px}
 
 /* Projects */
@@ -145,7 +148,7 @@ h3{font-size:17.5px;font-weight:600;line-height:1.5;margin:0;color:var(--text)}
 .project-card:last-child{margin-bottom:0}
 .entry-heading{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 4px}
 .entry-heading time,.entry-date{color:var(--muted);font-size:15px;line-height:1.5;white-space:nowrap;font-variant-numeric:tabular-nums}
-.project-card h3{font-size:17px}
+.project-card h3{font-size:17.5px;color:var(--title)}
 .project-card p{font-size:16px;color:var(--text-2);margin:8px 0 0;line-height:1.7}
 .project-card .entry-heading p strong{display:inline-block;font-size:14px;font-weight:600;color:var(--gold);background:var(--gold-soft);padding:2px 11px;border-radius:999px;margin-top:2px}
 .project-card .tech-stack{font-size:14px;color:var(--muted);margin-top:12px}
@@ -153,13 +156,11 @@ h3{font-size:17.5px;font-weight:600;line-height:1.5;margin:0;color:var(--text)}
 .media-project{display:grid;grid-template-columns:minmax(0,32%) minmax(0,1fr);column-gap:24px;align-items:start}
 .media-project video{grid-column:1;grid-row:1/3;align-self:start;margin-top:4px;display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;background:#19171b}
 .media-project .video-crop{grid-column:1;grid-row:1/3;align-self:start;margin-top:4px;position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:12px;background:#19171b}
-/* The recording is a 1024×752 dashboard; the scene camera occupies x 0–512, y 304–592 (exactly 16:9). */
 .media-project video.full-frame{aspect-ratio:auto}
-.media-note{font-size:14px;color:var(--muted)}
+.media-note{font-size:13.5px!important;color:var(--muted)!important;margin-top:6px!important}
 .media-project .entry-heading{grid-column:2;display:block}
 .media-project .project-details{grid-column:2;min-width:0}
-.media-project .project-details p:last-child a{font-weight:500}
-.project-links{display:flex;flex-wrap:wrap;gap:6px 14px}
+.project-card .project-links{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:14px}
 
 /* Experience & education */
 .experience-entry{display:grid;grid-template-columns:64px minmax(0,1fr);gap:20px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
@@ -250,6 +251,14 @@ html[lang="zh-CN"] .about-section p,html[lang="zh-CN"] .paper-description,html[l
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-github" viewBox="0 0 16 16"><path class="fill" fill="currentColor" stroke="none" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></symbol>
+  <symbol id="i-paper" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 5 3.5-5 3.5z"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20h16M7 16v-5M12 16V7M17 16v-8"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="m21 16-5-5-9 9"/></symbol>
+</svg>
   <a class="skip-link" href="#main"><span lang="en">Skip to content</span><span lang="zh-CN">跳转到正文</span></a>
   <header class="topline">
     <div class="topline-inner">
@@ -327,7 +336,7 @@ html[lang="zh-CN"] .about-section p,html[lang="zh-CN"] .paper-description,html[l
           <div class="paper-content">
             <h3 id="thinkwam-title"><a href="https://arxiv.org/abs/2611.21258">ThinkWAM: Rethinking Latent Futures for Action Refinement</a></h3>
             <p class="authors">Haoyun Tang*, Baqiao Deng*, Enjin Zhou, Songwen Tian, <strong>Keyao Xu</strong>, Bowen Jing, Kun Wang, Ke Ma, Zhandong Mei†, Huibin Li†</p>
-            <p class="paper-links"><a href="https://arxiv.org/abs/2611.21258">arXiv</a><span aria-hidden="true">/</span><a href="https://www.alphaxiv.org/abs/2611.21258">alphaXiv</a><span aria-hidden="true">/</span><a href="https://thinkwam-project.github.io/"><span lang="en">Website</span><span lang="zh-CN">项目主页</span></a><span aria-hidden="true">/</span><a href="https://github.com/HaoyunT/Thinkwam"><span lang="en">Code</span><span lang="zh-CN">代码</span></a></p>
+            <p class="paper-links"><a class="link-btn" href="https://arxiv.org/abs/2611.21258"><svg class="ic" aria-hidden="true"><use href="#i-paper"/></svg>arXiv</a><a class="link-btn" href="https://www.alphaxiv.org/abs/2611.21258"><svg class="ic" aria-hidden="true"><use href="#i-paper"/></svg>alphaXiv</a><a class="link-btn" href="https://thinkwam-project.github.io/"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg><span lang="en">Website</span><span lang="zh-CN">项目主页</span></a><a class="link-btn" href="https://github.com/HaoyunT/Thinkwam"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a></p>
             <p class="venue">arXiv preprint · <strong>2026</strong></p>
             <p class="paper-description"><span lang="en">Closes the gap between an action proposal and its predicted future: the proposal corrects multi-horizon future latents that condition a second action pass, reaching 64.4% real-world OOD success at 101.2 ms per chunk.</span><span lang="zh-CN">先提出动作，再用它修正多时间尺度的未来隐变量，并以修正后的未来引导第二轮动作生成；真机分布外任务成功率 64.4%，每个动作块推理 101.2 ms。</span></p>
           </div>
@@ -339,7 +348,7 @@ html[lang="zh-CN"] .about-section p,html[lang="zh-CN"] .paper-description,html[l
           <div class="paper-content">
             <h3 id="ham-title"><a href="https://github.com/HaoyunT/HaM_World">HaM-World: Soft-Hamiltonian World Models with Selective Memory for Planning</a></h3>
             <p class="authors">Haoyun Tang*, Haodong Cui*, <strong>Keyao Xu</strong>, Zhandong Mei, Kun Wang</p>
-            <p class="paper-links"><a href="https://github.com/HaoyunT/HaM_World"><span lang="en">Code</span><span lang="zh-CN">代码</span></a><span aria-hidden="true">/</span><a href="https://github.com/HaoyunT/HaM_World#results"><span lang="en">Results</span><span lang="zh-CN">实验结果</span></a><span aria-hidden="true">/</span><a href="https://raw.githubusercontent.com/HaoyunT/HaM_World/main/assets/architecture_overview.png"><span lang="en">Architecture</span><span lang="zh-CN">框架图</span></a></p>
+            <p class="paper-links"><a class="link-btn" href="https://github.com/HaoyunT/HaM_World"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a><a class="link-btn" href="https://github.com/HaoyunT/HaM_World#results"><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg><span lang="en">Results</span><span lang="zh-CN">实验结果</span></a><a class="link-btn" href="https://raw.githubusercontent.com/HaoyunT/HaM_World/main/assets/architecture_overview.png"><svg class="ic" aria-hidden="true"><use href="#i-image"/></svg><span lang="en">Architecture</span><span lang="zh-CN">框架图</span></a></p>
             <p class="venue"><strong>NeurIPS 2026</strong></p>
             <p class="paper-description"><span lang="en">Soft-Hamiltonian latent dynamics and selective memory for long-horizon prediction and model-based planning.</span><span lang="zh-CN">结合软哈密顿隐空间动力学与选择性记忆，研究长时序预测和基于世界模型的规划。</span></p>
           </div>
@@ -360,7 +369,7 @@ html[lang="zh-CN"] .about-section p,html[lang="zh-CN"] .paper-description,html[l
           <div class="paper-content">
             <h3 id="stability-title"><a href="https://doi.org/10.3390/axioms13110783">The Stability of a Predator–Prey Model with Cross-Dispersal in a Multi-Patch Environment</a></h3>
             <p class="authors"><strong>Keyao Xu</strong>, Keyu Peng, Shang Gao</p>
-            <p class="paper-links"><a href="https://doi.org/10.3390/axioms13110783"><span lang="en">Paper</span><span lang="zh-CN">论文</span></a><span aria-hidden="true">/</span><span class="doi">DOI: 10.3390/axioms13110783</span></p>
+            <p class="paper-links"><a class="link-btn" href="https://doi.org/10.3390/axioms13110783"><svg class="ic" aria-hidden="true"><use href="#i-paper"/></svg><span lang="en">Paper</span><span lang="zh-CN">论文</span></a><span class="doi">DOI: 10.3390/axioms13110783</span></p>
             <p class="venue">Axioms, 13(11), 783 · <strong>2024</strong></p>
             <p class="paper-description"><span lang="en">Graph-theoretic and Lyapunov methods for the global stability of nonlinear multi-patch dynamical systems.</span><span lang="zh-CN">利用图论与 Lyapunov 方法，建立多斑块非线性动力系统的全局稳定性判据。</span></p>
           </div>
@@ -377,11 +386,10 @@ html[lang="zh-CN"] .about-section p,html[lang="zh-CN"] .paper-description,html[l
         </div>
         <video class="full-frame" autoplay muted loop playsinline preload="auto" width="720" height="544" poster="b601-pick-place-poster.jpg" src="b601-pick-place.mp4" aria-labelledby="b601-title"></video>
         <div class="project-details">
-          <p><span lang="en">Ported the Show-Harness vision-language agent to a 6-DoF <strong>reBot B601-DM</strong> arm with scene and wrist cameras, mapping discrete actions to arm motion through inverse kinematics. The zero-shot agent completed 2 of 10 real-robot trials; 7 of the 8 failures occurred at grasping.</span><span lang="zh-CN">将 Show-Harness 视觉语言智能体接入六轴 <strong>reBot B601-DM</strong>，融合场景与腕部双视角观测，通过逆运动学把离散动作转换为机械臂运动。零样本策略在 10 次真机试验中完成 2 次抓放，8 次失败中有 7 次发生在抓取阶段。</span></p>
-          <p><span lang="en">Generated scripted pick-and-place demonstrations in MuJoCo, converted 50 training trajectories into 1,351 dual-view action samples, and LoRA-fine-tuned <strong>Qwen3.5-2B</strong> to predict the next action. In closed-loop simulation on 3 preset layouts, the policy grasped the cube 3/3 times and finished placement 2/3 times.</span><span lang="zh-CN">在 MuJoCo 中用几何脚本生成抓放示范，将 50 条训练轨迹转为 1,351 个双视角动作样本，用 LoRA 微调 <strong>Qwen3.5-2B</strong> 预测下一步动作。在 3 个预设仿真摆位上闭环评测，3/3 抓住方块，2/3 完成放置并自主结束。</span></p>
-          <p class="tech-stack">Show-Harness · Qwen3.5-2B · LoRA · MuJoCo · Inverse Kinematics</p>
-          <p class="media-note"><span lang="en">The looping video is an AI-reconstructed demonstration; the real-robot recording is linked below.</span><span lang="zh-CN">左侧循环视频为 AI 重建演示，真机原始录像见下方链接。</span></p>
-          <p class="project-links"><a href="https://github.com/keyao0121/rebot-b601-show-harness">GitHub</a><a href="b601-hardware-trial.mp4"><span lang="en">Real-robot trial (successful run)</span><span lang="zh-CN">真机试验录像（成功的一次）</span></a></p>
+          <p><span lang="en">Ported the Show-Harness VLM agent to a 6-DoF <strong>reBot B601-DM</strong> arm with dual-view perception and IK execution: 2/10 zero-shot real-robot successes. A LoRA-tuned <strong>Qwen3.5-2B</strong> on 1,351 MuJoCo demo samples then grasped 3/3 and placed 2/3 in closed-loop simulation.</span><span lang="zh-CN">将 Show-Harness 视觉语言智能体移植到六轴 <strong>reBot B601-DM</strong>（双视角观测、逆运动学执行），零样本真机抓放 2/10 成功；再用 1,351 个 MuJoCo 示范样本 LoRA 微调 <strong>Qwen3.5-2B</strong>，仿真闭环抓取 3/3、放置 2/3。</span></p>
+          <p class="tech-stack">Show-Harness · Qwen3.5-2B · LoRA · MuJoCo</p>
+          <p class="project-links"><a class="link-btn" href="https://github.com/keyao0121/rebot-b601-show-harness"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a><a class="link-btn" href="b601-hardware-trial.mp4"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg><span lang="en">Real-robot recording</span><span lang="zh-CN">真机录像</span></a></p>
+          <p class="media-note"><span lang="en">Looping video: AI-reconstructed demonstration.</span><span lang="zh-CN">循环视频为 AI 重建演示。</span></p>
         </div>
       </article>
       <article class="project-card media-project" id="thinkwam-real-robot" aria-labelledby="thinkwam-robot-title">
@@ -390,9 +398,9 @@ html[lang="zh-CN"] .about-section p,html[lang="zh-CN"] .paper-description,html[l
         </div>
         <video autoplay muted loop playsinline preload="auto" width="640" height="360" poster="https://haoyunt.github.io/images/thinkwam_realrobot_poster.jpg?v=4" src="https://haoyunt.github.io/images/thinkwam_realrobot.mp4?v=4" aria-labelledby="thinkwam-robot-title"></video>
         <div class="project-details">
-          <p><span lang="en">Deployed ThinkWAM on a Galaxea A1Z arm for pick-and-place under three out-of-distribution conditions (multiple target objects, color distractors, purple lighting) with human disturbance, reaching 64.4% mean success with 101.2 ms two-pass inference per action chunk.</span><span lang="zh-CN">在 Galaxea A1Z 机械臂上部署 ThinkWAM 完成抓取放置，测试三种分布外条件（多目标物体、颜色干扰物、紫色光照）并加入人为干扰，平均成功率 64.4%，两轮推理每个动作块 101.2 ms。</span></p>
-          <p class="tech-stack">World Action Model · Real-Robot Manipulation · OOD Generalization · Action Refinement</p>
-          <p class="project-links"><a href="https://haoyunt.github.io/images/thinkwam_realrobot.mp4?v=4"><span lang="en">Watch demo (2× speed)</span><span lang="zh-CN">观看演示（2 倍速）</span></a><a href="https://thinkwam-project.github.io/"><span lang="en">Project website</span><span lang="zh-CN">项目主页</span></a></p>
+          <p><span lang="en">Deployed ThinkWAM on a Galaxea A1Z arm for pick-and-place under three out-of-distribution conditions with human disturbance: 64.4% mean success at 101.2 ms per action chunk.</span><span lang="zh-CN">在 Galaxea A1Z 机械臂上部署 ThinkWAM 做抓取放置，覆盖三类分布外条件并加入人为干扰：平均成功率 64.4%，每个动作块推理 101.2 ms。</span></p>
+          <p class="tech-stack">World Action Model · OOD Generalization · Real Robot</p>
+          <p class="project-links"><a class="link-btn" href="https://thinkwam-project.github.io/"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg><span lang="en">Website</span><span lang="zh-CN">项目主页</span></a><a class="link-btn" href="https://haoyunt.github.io/images/thinkwam_realrobot.mp4?v=4"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg><span lang="en">Demo (2×)</span><span lang="zh-CN">演示（2 倍速）</span></a></p>
         </div>
       </article>
       <article class="project-card media-project" id="tianjin-hackathon" aria-labelledby="workstation-title">
@@ -402,15 +410,16 @@ html[lang="zh-CN"] .about-section p,html[lang="zh-CN"] .paper-description,html[l
         </div>
         <video autoplay muted loop playsinline preload="auto" width="640" height="360" poster="tianjin-hackathon-poster.jpg" src="tianjin_hackathon_3x.mp4" aria-labelledby="workstation-title"></video>
         <div class="project-details">
-          <p><span lang="en">YOLOv8 detects parts in a pile, and an Orbbec RGB-D camera locates them in 3D. AnyGrasp predicts zero-shot 6-DoF grasps. A ROS 2 state machine coordinates loading and unloading, using hand–eye calibration and coarse-to-fine inverse kinematics to align each part’s hole with the fixture pin.</span><span lang="zh-CN">用 YOLOv8 检测堆叠工件，结合奥比中光 RGB-D 相机定位，再用 AnyGrasp 零样本预测六自由度抓取位姿。ROS 2 状态机控制上下料流程，通过手眼标定和由粗到细的逆运动学对准工件孔与夹具定位销，完成插装。</span></p>
-          <p><a href="tianjin_hackathon_3x.mp4"><span lang="en">Watch demo (3× speed)</span><span lang="zh-CN">观看演示（3 倍速）</span></a></p>
+          <p><span lang="en">YOLOv8 detection with RGB-D localization and AnyGrasp 6-DoF grasping; a ROS 2 state machine with hand–eye calibration aligns each part’s hole with the fixture pin.</span><span lang="zh-CN">YOLOv8 检测加 RGB-D 定位，AnyGrasp 零样本预测六自由度抓取；ROS 2 状态机结合手眼标定，把工件孔对准夹具定位销完成插装。</span></p>
+          <p class="tech-stack">YOLOv8 · AnyGrasp · ROS 2 · Hand–Eye Calibration</p>
+          <p class="project-links"><a class="link-btn" href="tianjin_hackathon_3x.mp4"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg><span lang="en">Demo (3×)</span><span lang="zh-CN">演示（3 倍速）</span></a></p>
         </div>
       </article>
       <div class="project-card">
         <div class="entry-heading"><h3><span lang="en">Visual Diffusion Policy for Robot Manipulation</span><span lang="zh-CN">视觉 Diffusion Policy 机器人操控系统</span></h3><time>09–10 / 2026</time></div>
-        <p><span lang="en">Reproduced a visual Diffusion Policy on RoboMimic NutAssemblySquare that predicts action sequences from two-camera RGB images and proprioception. Implemented a PyTorch gated state-space memory module between the visual encoders and the diffusion policy, and ran closed-loop MuJoCo evaluation: the baseline and the memory model each completed the assembly on the same five test seeds (5/5 each).</span><span lang="zh-CN">在 RoboMimic NutAssemblySquare 上复现视觉 Diffusion Policy，用双相机 RGB 图像和机器人本体状态预测动作序列。在视觉编码器与扩散策略之间实现 PyTorch 门控状态空间记忆模块，并完成 MuJoCo 闭环评估：基线与记忆模型在相同的 5 个测试种子上均完成装配（各 5/5）。</span></p>
-        <p class="tech-stack">PyTorch · RoboMimic · MuJoCo · Robosuite</p>
-        <p><a href="https://github.com/keyao0121/visual-diffusion-policy">GitHub</a></p>
+        <p><span lang="en">Reproduced visual Diffusion Policy on RoboMimic NutAssemblySquare and added a gated state-space memory module between the visual encoders and the policy; baseline and memory model each succeeded 5/5 on the same test seeds in closed-loop MuJoCo evaluation.</span><span lang="zh-CN">在 RoboMimic NutAssemblySquare 上复现视觉 Diffusion Policy，在视觉编码器与策略之间加入门控状态空间记忆模块；MuJoCo 闭环评估中，基线与记忆模型在相同测试种子上各 5/5 成功。</span></p>
+        <p class="tech-stack">PyTorch · RoboMimic · MuJoCo</p>
+        <p class="project-links"><a class="link-btn" href="https://github.com/keyao0121/visual-diffusion-policy"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a></p>
       </div>
       <div class="project-card">
         <div class="entry-heading"><h3><span lang="en">Risk-aware IL/RL Adaptive Scheduler</span><span lang="zh-CN">风险感知的 IL/RL 自适应调度</span></h3><span class="status-badge"><span lang="en">Ongoing</span><span lang="zh-CN">进行中</span></span></div>
