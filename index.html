@@ -16,7 +16,7 @@
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%237652a4%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2243%22%20text-anchor%3D%22middle%22%20font-family%3D%22Georgia%2Cserif%22%20font-style%3D%22italic%22%20font-size%3D%2232%22%20fill%3D%22white%22%3Ekx%3C%2Ftext%3E%3C%2Fsvg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
   <style>/* Layout originally adapted from w-r-s/academic-homepage-template; restyled for Keyao Xu. */
 :root{
   --bg:#fbfaf8;--surface:#ffffff;--surface-2:#f4f1f8;
@@ -29,7 +29,6 @@
   --shadow:0 1px 2px #1f182a0a,0 8px 24px -12px #2a1d4426;
   --nav-bg:#fbfaf8d9;--figure-bg:#ffffff;
   --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
-  --serif:"Source Serif 4","Iowan Old Style",Georgia,"Songti SC","Noto Serif SC","STSong",serif;
   --wrap:min(1160px,calc(100% - 56px));
   color-scheme:light;
 }
@@ -64,7 +63,7 @@ p{margin-top:0}
 .topline{position:sticky;top:0;z-index:20;background:var(--nav-bg);-webkit-backdrop-filter:saturate(1.4) blur(12px);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
 .topline.scrolled{border-bottom-color:var(--line)}
 .topline-inner{width:var(--wrap);margin:0 auto;height:64px;display:flex;align-items:center;gap:24px}
-.site-signature{font-family:var(--serif);font-size:21px;font-weight:600;color:var(--text);letter-spacing:-.01em}
+.site-signature{font-family:var(--sans);font-size:21px;font-weight:600;color:var(--text);letter-spacing:-.01em}
 .site-signature:hover{color:var(--text);text-decoration:none}
 .site-signature span{color:var(--accent)}
 .section-nav{display:flex;gap:2px;margin-left:auto;font-size:15px}
@@ -80,7 +79,7 @@ p{margin-top:0}
 .layout{width:var(--wrap);margin:0 auto;display:grid;grid-template-columns:272px minmax(0,1fr);gap:64px;align-items:start;padding-top:44px}
 .profile-panel{position:sticky;top:92px;min-width:0}
 .profile-avatar{display:block;width:180px;height:180px;object-fit:cover;border-radius:24px;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--surface)}
-.profile-panel h1{font-family:var(--serif);font-size:32px;font-weight:600;line-height:1.15;letter-spacing:-.02em;margin:24px 0 8px}
+.profile-panel h1{font-family:var(--sans);font-size:32px;font-weight:600;line-height:1.15;letter-spacing:-.02em;margin:24px 0 8px}
 .profile-role{font-size:15.5px;color:var(--text-2);margin:0;line-height:1.5}
 .profile-affil{font-size:15.5px;color:var(--accent);font-weight:500;margin:2px 0 0}
 .profile-facts{list-style:none;margin:22px 0 0;padding:20px 0 0;border-top:1px solid var(--line);display:grid;gap:11px}
@@ -98,7 +97,7 @@ html[lang="zh-CN"] .panel-label{letter-spacing:.14em}
 .page{min-width:0;padding-bottom:24px}
 .page-section{scroll-margin-top:84px;margin-top:64px}
 .page-section:first-child{margin-top:0}
-h2{display:flex;align-items:center;gap:18px;font-family:var(--serif);font-size:26px;font-weight:600;line-height:1.3;margin:0 0 24px;letter-spacing:-.015em;color:var(--accent)}
+h2{display:flex;align-items:center;gap:18px;font-family:var(--sans);font-size:26px;font-weight:600;line-height:1.3;margin:0 0 24px;letter-spacing:-.015em;color:var(--accent)}
 h2::before{content:"";flex:none;width:6px;height:.9em;border-radius:3px;background:var(--hl);margin-right:-6px}
 h2::after{content:"";flex:1;height:1px;background:var(--line-2)}
 h3{font-size:17.5px;font-weight:600;line-height:1.5;margin:0;color:var(--text)}
@@ -129,7 +128,7 @@ h3{font-size:17.5px;font-weight:600;line-height:1.5;margin:0;color:var(--text)}
 .architecture-figure{width:100%;height:162px;object-fit:contain;display:block;background:#fff;padding:8px}
 .math-visual svg{display:block;width:100%;height:162px}
 .paper-content{display:flex;flex-direction:column}
-.paper-content h3{font-family:var(--serif);font-size:19.5px;font-weight:600;line-height:1.35;margin:0 0 10px;letter-spacing:-.005em}
+.paper-content h3{font-family:var(--sans);font-size:19.5px;font-weight:600;line-height:1.35;margin:0 0 10px;letter-spacing:-.005em}
 .paper-content h3 a{color:var(--title)}
 .paper-content h3 a:hover{color:var(--title-hover);text-decoration:none}
 .authors{font-size:15.5px;line-height:1.65;margin:0 0 12px;color:var(--muted)}
@@ -365,8 +364,8 @@ html[lang="zh-CN"] .about-section p,html[lang="zh-CN"] .paper-description,html[l
               <g fill="#7954a4" stroke="#fff" stroke-width="2"><circle cx="33" cy="43" r="7"/><circle cx="70" cy="24" r="8"/><circle cx="104" cy="49" r="7"/><circle cx="85" cy="86" r="8"/><circle cx="45" cy="96" r="7"/></g>
               <path d="M122 52h15m-4-4 4 4-4 4" stroke="#a28abc" fill="none" stroke-width="1.5"/>
               <text x="153" y="59" font-size="23" font-family="Georgia,serif" font-style="italic" fill="#65418c">V̇ ≤ 0</text>
-              <text x="147" y="78" font-size="8" font-family="Arial,sans-serif" fill="#796b87">GLOBAL STABILITY</text>
-              <text x="110" y="125" text-anchor="middle" font-size="8" font-family="Arial,sans-serif" letter-spacing="1.4" fill="#796b87">MULTI-PATCH SYSTEMS</text>
+              <text x="147" y="78" font-size="8" fill="#796b87">GLOBAL STABILITY</text>
+              <text x="110" y="125" text-anchor="middle" font-size="8" letter-spacing="1.4" fill="#796b87">MULTI-PATCH SYSTEMS</text>
             </svg>
           </a>
           <div class="paper-content">
