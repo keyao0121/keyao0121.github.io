@@ -1,0 +1,124 @@
+---
+permalink: /
+title: "Keyao Xu"
+excerpt: "M.Sc. student in mathematics at Nankai University, working on world models and robot learning."
+author_profile: true
+redirect_from:
+  - /about/
+  - /about.html
+---
+
+<div class="home" markdown="0">
+<h2 id="about"><span lang="en">About</span><span lang="zh-CN">个人简介</span></h2>
+<p><span lang="en">I am a master's student at the <strong>School of Mathematical Sciences, Nankai University</strong>. My interests include <strong>world models</strong>, <strong>robot learning</strong>, and <strong>mathematical reasoning</strong>.</span><span lang="zh-CN">我是<strong>南开大学数学科学学院</strong>的硕士研究生，关注<strong>世界模型</strong>、<strong>机器人学习</strong>与<strong>数学推理</strong>。</span></p>
+<p><span lang="en">With a background in dynamical systems, I explore how mathematical structure can inform learning and planning. I am currently an embodied AI research intern at the <strong>Embodied Brain Lab (EBL), Tianjin University</strong>, working on agent-driven real-to-sim-to-real failure correction for robot manipulation.</span><span lang="zh-CN">从动力系统出发，我希望探索数学结构如何帮助模型学习与规划。目前在<strong>天津大学 Embodied Brain Lab（EBL）</strong>做具身智能研究实习，研究 Agent 驱动的机器人操作 Real-to-Sim-to-Real 闭环修正。</span></p>
+<p class="interests"><span class="interests-label"><span lang="en">Research interests</span><span lang="zh-CN">研究兴趣</span></span><span class="chip"><span lang="en">World Models</span><span lang="zh-CN">世界模型</span></span><span class="chip"><span lang="en">Robot Learning</span><span lang="zh-CN">机器人学习</span></span><span class="chip"><span lang="en">Mathematical Reasoning</span><span lang="zh-CN">数学推理</span></span><span class="chip"><span lang="en">Dynamical Systems</span><span lang="zh-CN">动力系统</span></span></p>
+<h2 id="news"><span lang="en">News</span><span lang="zh-CN">近期动态</span></h2>
+<ul class="news-list"><li><span class="news-date">Nov. 2026</span><span class="news-text"><span lang="en"><a href="https://arxiv.org/abs/2611.21258">ThinkWAM</a> is now on arXiv.</span><span lang="zh-CN"><a href="https://arxiv.org/abs/2611.21258">ThinkWAM</a> 已发布于 arXiv。</span></span></li><li><span class="news-date">Sep. 2026</span><span class="news-text"><span lang="en"><a href="https://github.com/HaoyunT/HaM_World">HaM-World</a> was accepted to <strong>NeurIPS 2026</strong>.</span><span lang="zh-CN"><a href="https://github.com/HaoyunT/HaM_World">HaM-World</a> 被 <strong>NeurIPS 2026</strong> 录用。</span></span></li><li><span class="news-date">Sep. 2026</span><span class="news-text"><span lang="en">I started my master's studies in Mathematics at <strong>Nankai University</strong>.</span><span lang="zh-CN">进入<strong>南开大学</strong>攻读数学硕士学位。</span></span></li><li><span class="news-date">Nov. 2024</span><span class="news-text"><span lang="en">Our work on multi-patch stability was published in <a href="https://doi.org/10.3390/axioms13110783">Axioms</a>.</span><span lang="zh-CN">关于多斑块系统稳定性的研究发表于 <a href="https://doi.org/10.3390/axioms13110783">Axioms</a>。</span></span></li></ul>
+<h2 id="publications"><span lang="en">Publications</span><span lang="zh-CN">论文成果</span></h2>
+<p class="section-note"><span lang="en">* Equal contribution. † Co-corresponding authors.</span><span lang="zh-CN">* 表示共同贡献，† 表示共同通讯作者。</span></p>
+<div class="paper">
+<div class="paper-media"><a href="https://thinkwam-project.github.io/"><img src="https://haoyunt.github.io/images/ThinkWAM.webp" alt="ThinkWAM overview" loading="lazy"></a></div>
+<div class="paper-body">
+<span class="venue">arXiv preprint · 2026</span>
+<h3><a href="https://arxiv.org/abs/2611.21258">ThinkWAM: Rethinking Latent Futures for Action Refinement</a></h3>
+<p class="authors">Haoyun Tang*, Baqiao Deng*, Enjin Zhou, Songwen Tian, <strong>Keyao Xu</strong>, Bowen Jing, Kun Wang, Ke Ma, Zhandong Mei†, Huibin Li†</p>
+<p class="desc"><span lang="en">Closes the gap between an action proposal and its predicted future: the proposal corrects multi-horizon future latents that condition a second action pass, reaching 64.4% real-world OOD success at 101.2 ms per chunk.</span><span lang="zh-CN">先提出动作，再用它修正多时间尺度的未来隐变量，并以修正后的未来引导第二轮动作生成；真机分布外任务成功率 64.4%，每个动作块推理 101.2 ms。</span></p>
+<p class="links"><a class="link-btn" href="https://arxiv.org/abs/2611.21258"><i class="fas fa-file-lines" aria-hidden="true"></i>arXiv</a><a class="link-btn" href="https://www.alphaxiv.org/abs/2611.21258"><i class="fas fa-file-lines" aria-hidden="true"></i>alphaXiv</a><a class="link-btn" href="https://thinkwam-project.github.io/"><i class="fas fa-globe" aria-hidden="true"></i><span lang="en">Website</span><span lang="zh-CN">项目主页</span></a><a class="link-btn" href="https://github.com/HaoyunT/Thinkwam"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a></p>
+</div>
+</div>
+<div class="paper featured">
+<div class="paper-media"><a href="https://raw.githubusercontent.com/HaoyunT/HaM_World/main/assets/architecture_overview.png"><img src="https://raw.githubusercontent.com/HaoyunT/HaM_World/main/assets/architecture_overview.png" alt="HaM-World architecture" loading="lazy"></a></div>
+<div class="paper-body">
+<span class="venue">NeurIPS 2026</span>
+<h3><a href="https://github.com/HaoyunT/HaM_World">HaM-World: Soft-Hamiltonian World Models with Selective Memory for Planning</a></h3>
+<p class="authors">Haoyun Tang*, Haodong Cui*, <strong>Keyao Xu</strong>, Zhandong Mei, Kun Wang</p>
+<p class="desc"><span lang="en">Soft-Hamiltonian latent dynamics and selective memory for long-horizon prediction and model-based planning.</span><span lang="zh-CN">结合软哈密顿隐空间动力学与选择性记忆，研究长时序预测和基于世界模型的规划。</span></p>
+<p class="links"><a class="link-btn" href="https://github.com/HaoyunT/HaM_World"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a><a class="link-btn" href="https://github.com/HaoyunT/HaM_World#results"><i class="fas fa-chart-simple" aria-hidden="true"></i><span lang="en">Results</span><span lang="zh-CN">实验结果</span></a><a class="link-btn" href="https://raw.githubusercontent.com/HaoyunT/HaM_World/main/assets/architecture_overview.png"><i class="fas fa-image" aria-hidden="true"></i><span lang="en">Architecture</span><span lang="zh-CN">框架图</span></a></p>
+</div>
+</div>
+<div class="paper">
+<div class="paper-media"><a href="https://doi.org/10.3390/axioms13110783" class="math-visual"><svg viewBox="0 0 220 140" role="img" aria-label="Illustrative network of interacting patches and a Lyapunov stability function">
+<defs><linearGradient id="math-wash" x2="1" y2="1"><stop stop-color="#f8f4ff"/><stop offset="1" stop-color="#eae1f5"/></linearGradient></defs>
+<rect width="220" height="140" rx="6" fill="url(#math-wash)"/>
+<g stroke="#a28abc" stroke-width="1.4"><path d="M33 43 70 24 104 49 85 86 45 96 33 43 85 86M70 24 85 86M45 96 104 49M33 43 104 49" fill="none"/></g>
+<g fill="#7954a4" stroke="#fff" stroke-width="2"><circle cx="33" cy="43" r="7"/><circle cx="70" cy="24" r="8"/><circle cx="104" cy="49" r="7"/><circle cx="85" cy="86" r="8"/><circle cx="45" cy="96" r="7"/></g>
+<path d="M122 52h15m-4-4 4 4-4 4" stroke="#a28abc" fill="none" stroke-width="1.5"/>
+<text x="153" y="59" font-size="23" font-family="Georgia,serif" font-style="italic" fill="#65418c">V̇ ≤ 0</text>
+<text x="147" y="78" font-size="8" fill="#796b87">GLOBAL STABILITY</text>
+<text x="110" y="125" text-anchor="middle" font-size="8" letter-spacing="1.4" fill="#796b87">MULTI-PATCH SYSTEMS</text>
+</svg></a></div>
+<div class="paper-body">
+<span class="venue">Axioms, 13(11), 783 · 2024</span>
+<h3><a href="https://doi.org/10.3390/axioms13110783">The Stability of a Predator–Prey Model with Cross-Dispersal in a Multi-Patch Environment</a></h3>
+<p class="authors"><strong>Keyao Xu</strong>, Keyu Peng, Shang Gao</p>
+<p class="desc"><span lang="en">Graph-theoretic and Lyapunov methods for the global stability of nonlinear multi-patch dynamical systems.</span><span lang="zh-CN">利用图论与 Lyapunov 方法，建立多斑块非线性动力系统的全局稳定性判据。</span></p>
+<p class="links"><a class="link-btn" href="https://doi.org/10.3390/axioms13110783"><i class="fas fa-file-lines" aria-hidden="true"></i><span lang="en">Paper</span><span lang="zh-CN">论文</span></a><span class="doi">DOI: 10.3390/axioms13110783</span></p>
+</div>
+</div>
+<h2 id="projects"><span lang="en">Projects</span><span lang="zh-CN">研究项目</span></h2>
+<div class="project has-media">
+<div class="project-media"><video class="full-frame" autoplay muted loop playsinline preload="auto" width="720" height="544" poster="/images/b601-pick-place-poster.jpg" src="/images/b601-pick-place.mp4"></video></div><div class="project-body">
+<div class="project-head"><h3><span lang="en">Show-Harness Pick-and-Place on reBot B601: Real-Robot Port and VLM Policy Fine-tuning</span><span lang="zh-CN">Show-Harness 机械臂抓放：B601 真机移植与视觉语言策略微调</span></h3><span class="date">11 / 2026</span></div>
+<p class="desc"><span lang="en">Ported the Show-Harness VLM agent to a 6-DoF <strong>reBot B601-DM</strong> arm with dual-view perception and IK execution: 2/10 zero-shot real-robot successes. A LoRA-tuned <strong>Qwen3.5-2B</strong> on 1,351 MuJoCo demo samples then grasped 3/3 and placed 2/3 in closed-loop simulation.</span><span lang="zh-CN">将 Show-Harness 视觉语言智能体移植到六轴 <strong>reBot B601-DM</strong>（双视角观测、逆运动学执行），零样本真机抓放 2/10 成功；再用 1,351 个 MuJoCo 示范样本 LoRA 微调 <strong>Qwen3.5-2B</strong>，仿真闭环抓取 3/3、放置 2/3。</span></p>
+<p class="stack">Show-Harness · Qwen3.5-2B · LoRA · MuJoCo</p>
+<p class="links"><a class="link-btn" href="https://github.com/keyao0121/rebot-b601-show-harness"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a><a class="link-btn" href="/images/b601-hardware-trial.mp4"><i class="fas fa-circle-play" aria-hidden="true"></i><span lang="en">Real-robot recording</span><span lang="zh-CN">真机录像</span></a></p><p class="media-note"><span lang="en">Looping video: AI-reconstructed demonstration.</span><span lang="zh-CN">循环视频为 AI 重建演示。</span></p>
+</div>
+</div>
+<div class="project has-media">
+<div class="project-media"><video autoplay muted loop playsinline preload="auto" width="640" height="360" poster="https://haoyunt.github.io/images/thinkwam_realrobot_poster.jpg?v=4" src="https://haoyunt.github.io/images/thinkwam_realrobot.mp4?v=4"></video></div><div class="project-body">
+<div class="project-head"><h3><span lang="en">ThinkWAM Real-Robot Deployment (Galaxea A1Z)</span><span lang="zh-CN">ThinkWAM 真机部署（Galaxea A1Z）</span></h3></div>
+<p class="desc"><span lang="en">Deployed ThinkWAM on a Galaxea A1Z arm for pick-and-place under three out-of-distribution conditions with human disturbance: 64.4% mean success at 101.2 ms per action chunk.</span><span lang="zh-CN">在 Galaxea A1Z 机械臂上部署 ThinkWAM 做抓取放置，覆盖三类分布外条件并加入人为干扰：平均成功率 64.4%，每个动作块推理 101.2 ms。</span></p>
+<p class="stack">World Action Model · OOD Generalization · Real Robot</p>
+<p class="links"><a class="link-btn" href="https://thinkwam-project.github.io/"><i class="fas fa-globe" aria-hidden="true"></i><span lang="en">Website</span><span lang="zh-CN">项目主页</span></a><a class="link-btn" href="https://haoyunt.github.io/images/thinkwam_realrobot.mp4?v=4"><i class="fas fa-circle-play" aria-hidden="true"></i><span lang="en">Demo (2×)</span><span lang="zh-CN">演示（2 倍速）</span></a></p>
+</div>
+</div>
+<div class="project has-media">
+<div class="project-media"><video autoplay muted loop playsinline preload="auto" width="640" height="360" poster="/images/tianjin-hackathon-poster.jpg" src="/images/tianjin_hackathon_3x.mp4"></video></div><div class="project-body">
+<div class="project-head"><h3><span lang="en">Robotic Loading and Unloading for a Welding Workstation</span><span lang="zh-CN">焊接工作站机器人自动上下料</span></h3></div>
+<span class="prize"><span lang="en">Tianjin Hackathon · Second Prize</span><span lang="zh-CN">天津黑客松 · 二等奖</span></span><p class="desc"><span lang="en">YOLOv8 detection with RGB-D localization and AnyGrasp 6-DoF grasping; a ROS 2 state machine with hand–eye calibration aligns each part’s hole with the fixture pin.</span><span lang="zh-CN">YOLOv8 检测加 RGB-D 定位，AnyGrasp 零样本预测六自由度抓取；ROS 2 状态机结合手眼标定，把工件孔对准夹具定位销完成插装。</span></p>
+<p class="stack">YOLOv8 · AnyGrasp · ROS 2 · Hand–Eye Calibration</p>
+<p class="links"><a class="link-btn" href="/images/tianjin_hackathon_3x.mp4"><i class="fas fa-circle-play" aria-hidden="true"></i><span lang="en">Demo (3×)</span><span lang="zh-CN">演示（3 倍速）</span></a></p>
+</div>
+</div>
+<div class="project">
+<div class="project-body">
+<div class="project-head"><h3><span lang="en">Visual Diffusion Policy for Robot Manipulation</span><span lang="zh-CN">视觉 Diffusion Policy 机器人操控系统</span></h3><span class="date">09–10 / 2026</span></div>
+<p class="desc"><span lang="en">Reproduced visual Diffusion Policy on RoboMimic NutAssemblySquare and added a gated state-space memory module between the visual encoders and the policy; baseline and memory model each succeeded 5/5 on the same test seeds in closed-loop MuJoCo evaluation.</span><span lang="zh-CN">在 RoboMimic NutAssemblySquare 上复现视觉 Diffusion Policy，在视觉编码器与策略之间加入门控状态空间记忆模块；MuJoCo 闭环评估中，基线与记忆模型在相同测试种子上各 5/5 成功。</span></p>
+<p class="stack">PyTorch · RoboMimic · MuJoCo</p>
+<p class="links"><a class="link-btn" href="https://github.com/keyao0121/visual-diffusion-policy"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a></p>
+</div>
+</div>
+<div class="project">
+<div class="project-body">
+<div class="project-head"><h3><span lang="en">Risk-aware IL/RL Adaptive Scheduler</span><span lang="zh-CN">风险感知的 IL/RL 自适应调度</span></h3><span class="status"><span lang="en">Ongoing</span><span lang="zh-CN">进行中</span></span></div>
+<p class="desc"><span lang="en">Exploring uncertainty estimates and gradient conflict to allocate training signals between imitation and reinforcement learning.</span><span lang="zh-CN">探索利用不确定性估计与梯度冲突，动态分配模仿学习和强化学习的训练信号。</span></p>
+<p class="stack">Imitation Learning · Reinforcement Learning · Robot Learning</p>
+<p class="links"></p>
+</div>
+</div>
+<h2 id="experience"><span lang="en">Experience</span><span lang="zh-CN">实习经历</span></h2>
+<div class="entry">
+<div class="entry-logo"><span class="text-logo">EBL</span></div>
+<div class="entry-body"><div class="entry-head"><h3><a href="https://tju-ma-ebl.github.io/"><span lang="en">Embodied Brain Lab (EBL), Tianjin University</span><span lang="zh-CN">天津大学 Embodied Brain Lab（EBL）</span></a></h3><span class="date"><span lang="en">09 / 2026 – Present</span><span lang="zh-CN">2026.09 – 至今</span></span></div><p class="role"><span lang="en">Embodied AI Research Intern</span><span lang="zh-CN">具身智能研究实习生</span></p><p class="desc"><span lang="en">LoopRSR: an agent-driven real-to-sim-to-real correction loop. A VLM diagnoses real-robot failures, the failing stage is reproduced and repaired in simulation, and the fix is re-validated on the robot. Stage-level repair fixed 12/12 controlled failure cases in Isaac Sim, versus 10/12 for a global-search baseline.</span><span lang="zh-CN">LoopRSR：Agent 驱动的 Real-to-Sim-to-Real 闭环修正。VLM 诊断真机失败，在仿真中复现并只修正出错阶段，再回到真机复验。在 Isaac Sim 的 12 个受控失败案例上修复 12/12，全局搜索基线为 10/12。</span></p></div>
+</div>
+<div class="entry">
+<div class="entry-logo"><img src="/images/bytedance.png" alt="ByteDance logo"></div>
+<div class="entry-body"><div class="entry-head"><h3><span lang="en">Nankai Mathematics × ByteDance Seed</span><span lang="zh-CN">南开数学 × 字节跳动 Seed</span></h3><span class="date"><span lang="en">08 – 11 / 2026</span><span lang="zh-CN">2026.08 – 2026.11</span></span></div><p class="role"><span lang="en">Research Intern</span><span lang="zh-CN">研究实习生</span></p><p class="desc"><span lang="en">Refactored the evaluation harness for LLM math-reasoning benchmarks and built a multi-stage pipeline: problem generation, quality filtering, batch inference, answer verification, and error analysis.</span><span lang="zh-CN">重构大模型数学推理 Benchmark 的评测 Harness，搭建“题目生成 → 质量筛选 → 批量推理 → 结果校验 → 错误分析”多阶段自动化评测流程。</span></p></div>
+</div>
+<div class="entry">
+<div class="entry-logo"><img src="/images/xiaohongshu.png" alt="Xiaohongshu logo" class="bleed"></div>
+<div class="entry-body"><div class="entry-head"><h3><span lang="en">Xiaohongshu</span><span lang="zh-CN">小红书</span></h3><span class="date"><span lang="en">03 – 07 / 2026</span><span lang="zh-CN">2026.03 – 2026.07</span></span></div><p class="role"><span lang="en">Recommendation Algorithm Intern</span><span lang="zh-CN">推荐算法实习生</span></p><p class="desc"><span lang="en">Multimodal generative retrieval with a Qwen2.5-VL-7B semantic codebook (offline Recall@1000 +11.8%), and user-state-aware filtering that cut negative exposure of target content by 78%.</span><span lang="zh-CN">基于 Qwen2.5-VL-7B 视觉语义码本做多模态生成式检索，离线 Recall@1000 +11.8%；用户状态感知的过滤策略使目标内容负面曝光 −78%。</span></p></div>
+</div>
+<h2 id="education"><span lang="en">Education</span><span lang="zh-CN">教育背景</span></h2>
+<div class="entry">
+<div class="entry-logo"><img src="/images/nankai-emblem.jpg" alt="Nankai University emblem"></div>
+<div class="entry-body"><div class="entry-head"><h3><span lang="en">Nankai University</span><span lang="zh-CN">南开大学</span></h3><span class="date"><span lang="en">09 / 2026 – Present</span><span lang="zh-CN">2026.09 – 至今</span></span></div><p class="desc"><span lang="en">M.Sc. in Mathematics · School of Mathematical Sciences</span><span lang="zh-CN">数学硕士 · 数学科学学院</span></p></div>
+</div>
+<div class="entry">
+<div class="entry-logo"><img src="https://xxgk.nefu.edu.cn/virtual_attach_file.vsb?afc=RU4-74Um7ioz7DoVRCPLmfkM4GiLmG2aMNLbMmVkMRMfoR70gihFp2hmCIa0UYybU1yPU1hVn7LDozlZUz-4nmffnNlaUllPnmQRUmLYUlnFL8L4Lm-YL46Foz9iLlLJv2bjo4OeosAZQDxJgDTJQty0Lz7iL1y8MR9agtA8pUdcc&amp;oid=1680665402&amp;tid=1152&amp;nid=4480&amp;e=.png" alt="Northeast Forestry University emblem"></div>
+<div class="entry-body"><div class="entry-head"><h3><span lang="en">Northeast Forestry University</span><span lang="zh-CN">东北林业大学</span></h3><span class="date">09 / 2022 – 07 / 2026</span></div><p class="desc"><span lang="en">B.Sc. in Mathematics · College of Science</span><span lang="zh-CN">数学学士 · 理学院</span></p></div>
+</div>
+<h2 id="awards"><span lang="en">Awards & Honors</span><span lang="zh-CN">奖项荣誉</span></h2>
+<ul class="awards"><li><span class="news-date">2023</span><span><span lang="en">Meritorious Winner, Mathematical Contest in Modeling</span><span lang="zh-CN">美国大学生数学建模竞赛 · M 奖</span></span></li><li><span class="news-date">2024</span><span><span lang="en">Provincial First Prize, Chinese Mathematics Competitions, Category A</span><span lang="zh-CN">全国大学生数学竞赛 A 类 · 省一等奖</span></span></li><li><span class="news-date">2024</span><span><span lang="en">First-class University Scholarship · Top 5%</span><span lang="zh-CN">校级一等奖学金 · Top 5%</span></span></li></ul>
+</div>

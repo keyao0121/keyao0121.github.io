@@ -1,0 +1,11 @@
+<script>
+  (function () {
+    var button = document.querySelector('#lang-toggle > button');
+    if (!button) return;
+    button.addEventListener('click', function () {
+      var next = document.documentElement.lang === 'zh-CN' ? 'en' : 'zh-CN';
+      document.documentElement.lang = next;
+      try { localStorage.setItem('keyao-language', next); } catch (e) {}
+    });
+  })();
+</script>
