@@ -150,11 +150,12 @@ h3{font-size:17.5px;font-weight:600;line-height:1.5;margin:0;color:var(--text)}
 .project-card .entry-heading p strong{display:inline-block;font-size:14px;font-weight:600;color:var(--gold);background:var(--gold-soft);padding:2px 11px;border-radius:999px;margin-top:2px}
 .project-card .tech-stack{font-size:14px;color:var(--muted);margin-top:12px}
 .status-badge{padding:2px 11px;background:var(--accent-soft);border-radius:999px;font-size:13.5px;font-weight:500;line-height:1.6;color:var(--accent);white-space:nowrap}
-.workstation-project{display:grid;grid-template-columns:minmax(0,44%) minmax(0,1fr);column-gap:26px;align-items:center}
-.workstation-project video{grid-column:1;grid-row:1/3;display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;background:#19171b}
-.workstation-project .entry-heading{grid-column:2;align-self:end;display:block}
-.workstation-project .project-details{grid-column:2;align-self:start;min-width:0}
-.workstation-project .project-details p:last-child a{font-weight:500}
+.media-project{display:grid;grid-template-columns:minmax(0,32%) minmax(0,1fr);column-gap:24px;align-items:start}
+.media-project video{grid-column:1;grid-row:1/3;align-self:start;margin-top:4px;display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;background:#19171b}
+.media-project .entry-heading{grid-column:2;display:block}
+.media-project .project-details{grid-column:2;min-width:0}
+.media-project .project-details p:last-child a{font-weight:500}
+.project-links{display:flex;flex-wrap:wrap;gap:6px 14px}
 
 /* Experience & education */
 .experience-entry{display:grid;grid-template-columns:64px minmax(0,1fr);gap:20px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
@@ -228,8 +229,8 @@ html[lang="zh-CN"] .about-section p,html[lang="zh-CN"] .paper-description,html[l
   .architecture-figure,.math-visual svg{height:170px}
   .paper-content h3{font-size:19px}
   .project-card{padding:18px}
-  .workstation-project{grid-template-columns:minmax(0,1fr);row-gap:14px}
-  .workstation-project .entry-heading,.workstation-project .project-details,.workstation-project video{grid-column:1;grid-row:auto}
+  .media-project{grid-template-columns:minmax(0,1fr);row-gap:14px}
+  .media-project .entry-heading,.media-project .project-details,.media-project video{grid-column:1;grid-row:auto}
   .entry-heading{flex-wrap:wrap;gap:2px 12px}
   .entry-body .entry-heading{flex-direction:column;gap:0}
   .experience-entry{grid-template-columns:52px minmax(0,1fr);gap:16px;align-items:start}
@@ -365,12 +366,23 @@ html[lang="zh-CN"] .about-section p,html[lang="zh-CN"] .paper-description,html[l
 
     <section id="projects" class="page-section" aria-labelledby="projects-title">
       <h2 id="projects-title"><span lang="en">Projects</span><span lang="zh-CN">研究项目</span></h2>
-      <article class="project-card workstation-project" id="tianjin-hackathon" aria-labelledby="workstation-title">
+      <article class="project-card media-project" id="thinkwam-real-robot" aria-labelledby="thinkwam-robot-title">
+        <div class="entry-heading">
+          <h3 id="thinkwam-robot-title"><span lang="en">ThinkWAM Real-Robot Deployment (Galaxea A1Z)</span><span lang="zh-CN">ThinkWAM 真机部署（Galaxea A1Z）</span></h3>
+        </div>
+        <video autoplay muted loop playsinline preload="auto" width="640" height="360" poster="https://haoyunt.github.io/images/thinkwam_realrobot_poster.jpg?v=4" src="https://haoyunt.github.io/images/thinkwam_realrobot.mp4?v=4" aria-labelledby="thinkwam-robot-title"></video>
+        <div class="project-details">
+          <p><span lang="en">Deployed ThinkWAM on a Galaxea A1Z arm for pick-and-place under three out-of-distribution conditions (multiple target objects, color distractors, purple lighting) with human disturbance, reaching 64.4% mean success with 101.2 ms two-pass inference per action chunk.</span><span lang="zh-CN">在 Galaxea A1Z 机械臂上部署 ThinkWAM 完成抓取放置，测试三种分布外条件（多目标物体、颜色干扰物、紫色光照）并加入人为干扰，平均成功率 64.4%，两轮推理每个动作块 101.2 ms。</span></p>
+          <p class="tech-stack">World Action Model · Real-Robot Manipulation · OOD Generalization · Action Refinement</p>
+          <p class="project-links"><a href="https://haoyunt.github.io/images/thinkwam_realrobot.mp4?v=4"><span lang="en">Watch demo (2× speed)</span><span lang="zh-CN">观看演示（2 倍速）</span></a><a href="https://thinkwam-project.github.io/"><span lang="en">Project website</span><span lang="zh-CN">项目主页</span></a></p>
+        </div>
+      </article>
+      <article class="project-card media-project" id="tianjin-hackathon" aria-labelledby="workstation-title">
         <div class="entry-heading">
           <h3 id="workstation-title"><span lang="en">Robotic Loading and Unloading for a Welding Workstation</span><span lang="zh-CN">焊接工作站机器人自动上下料</span></h3>
           <p><strong><span lang="en">Tianjin Hackathon · Second Prize</span><span lang="zh-CN">天津黑客松 · 二等奖</span></strong></p>
         </div>
-        <video autoplay muted loop playsinline controls preload="auto" width="640" height="360" poster="tianjin-hackathon-poster.jpg" src="tianjin_hackathon_3x.mp4" aria-labelledby="workstation-title"></video>
+        <video autoplay muted loop playsinline preload="auto" width="640" height="360" poster="tianjin-hackathon-poster.jpg" src="tianjin_hackathon_3x.mp4" aria-labelledby="workstation-title"></video>
         <div class="project-details">
           <p><span lang="en">YOLOv8 detects parts in a pile, and an Orbbec RGB-D camera locates them in 3D. AnyGrasp predicts zero-shot 6-DoF grasps. A ROS 2 state machine coordinates loading and unloading, using hand–eye calibration and coarse-to-fine inverse kinematics to align each part’s hole with the fixture pin.</span><span lang="zh-CN">用 YOLOv8 检测堆叠工件，结合奥比中光 RGB-D 相机定位，再用 AnyGrasp 零样本预测六自由度抓取位姿。ROS 2 状态机控制上下料流程，通过手眼标定和由粗到细的逆运动学对准工件孔与夹具定位销，完成插装。</span></p>
           <p><a href="tianjin_hackathon_3x.mp4"><span lang="en">Watch demo (3× speed)</span><span lang="zh-CN">观看演示（3 倍速）</span></a></p>
