@@ -114,6 +114,7 @@ html:not([lang="zh-CN"]) [lang="zh-CN"] { display: none !important; }
   /* Projects */
   .project-media video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; background: #19171b; }
   .project-media video.full-frame { aspect-ratio: auto; }
+  .project-media img { display: block; width: 100%; height: auto; border-radius: 8px; }
   .project-head, .entry-head { display: flex; justify-content: space-between; align-items: baseline; gap: 0.8em; }
   .date { color: var(--kx-muted); font-size: 0.85em; white-space: nowrap; font-variant-numeric: tabular-nums; }
   .status { padding: 0 9px; border-radius: 999px; background: var(--kx-soft); color: var(--global-link-color); font-size: 0.78em; white-space: nowrap; }

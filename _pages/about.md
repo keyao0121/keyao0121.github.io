@@ -81,16 +81,16 @@ redirect_from:
 <p class="links"><a class="link-btn" href="/images/tianjin_hackathon_3x.mp4"><i class="fas fa-circle-play" aria-hidden="true"></i><span lang="en">Demo (3×)</span><span lang="zh-CN">演示（3 倍速）</span></a></p>
 </div>
 </div>
-<div class="project">
-<div class="project-body">
+<div class="project has-media">
+<div class="project-media"><img src="/images/vdp-square-observations.jpg" width="818" height="406" alt="NutAssemblySquare observations from the agent-view and wrist cameras at four timesteps" loading="lazy"><p class="media-note"><span lang="en">Policy inputs: agent-view (top) and wrist (bottom) cameras over one expert demo.</span><span lang="zh-CN">策略输入：一条专家示范中的桌面相机（上）与腕部相机（下）观测。</span></p></div><div class="project-body">
 <div class="project-head"><h3><span lang="en">Visual Diffusion Policy for Robot Manipulation</span><span lang="zh-CN">视觉 Diffusion Policy 机器人操控系统</span></h3><span class="date">09–10 / 2026</span></div>
 <p class="desc"><span lang="en">Reproduced visual Diffusion Policy on RoboMimic NutAssemblySquare and added a gated state-space memory module between the visual encoders and the policy; baseline and memory model each succeeded 5/5 on the same test seeds in closed-loop MuJoCo evaluation.</span><span lang="zh-CN">在 RoboMimic NutAssemblySquare 上复现视觉 Diffusion Policy，在视觉编码器与策略之间加入门控状态空间记忆模块；MuJoCo 闭环评估中，基线与记忆模型在相同测试种子上各 5/5 成功。</span></p>
 <p class="stack">PyTorch · RoboMimic · MuJoCo</p>
 <p class="links"><a class="link-btn" href="https://github.com/keyao0121/visual-diffusion-policy"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a></p>
 </div>
 </div>
-<div class="project">
-<div class="project-body">
+<div class="project has-media">
+<div class="project-media"><video class="full-frame" autoplay muted loop playsinline preload="auto" width="640" height="560" poster="/images/supermimic-g1-replay.jpg" src="/images/supermimic-g1-replay.mp4"></video><p class="media-note"><span lang="en">Reference (left) vs. short-trained policy (right), run and walk, 1/4 speed.</span><span lang="zh-CN">左为参考动作，右为短训策略；上跑步下走路，1/4 速播放。</span></p></div><div class="project-body">
 <div class="project-head"><h3><span lang="en">SuperMimic Humanoid Motion Tracking Reproduction</span><span lang="zh-CN">SuperMimic 人形机器人运动跟踪复现</span></h3><span class="date">11 / 2026</span></div>
 <p class="desc"><span lang="en">Set up the official SuperMimic training and evaluation pipeline for Unitree G1 on a single RTX A6000, resampled LAFAN1 walk/run motions to 50 Hz, and jointly short-trained the world model and tracking policy for 201 iterations. Cross-machine reloads reproduce the same result: the policy still terminates at 0.90 s in the opening stance, so full tracking is not yet reproduced.</span><span lang="zh-CN">基于官方实现，在单卡 RTX A6000 上搭建 Unitree G1 仿真训练与评测流程，将 LAFAN1 走路、跑步动作转为 50 Hz，完成世界模型与跟踪策略 201 次迭代联合短训。跨机器重新加载评测结果一致：策略在起始站姿 0.90 秒处提前终止，完整跟踪尚未复现。</span></p>
 <p class="stack">MuJoCo Warp · PyTorch · Unitree G1 · LAFAN1</p>
