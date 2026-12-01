@@ -91,6 +91,14 @@ redirect_from:
 </div>
 <div class="project">
 <div class="project-body">
+<div class="project-head"><h3><span lang="en">SuperMimic Humanoid Motion Tracking Reproduction</span><span lang="zh-CN">SuperMimic 人形机器人运动跟踪复现</span></h3><span class="date">11 / 2026</span></div>
+<p class="desc"><span lang="en">Set up the official SuperMimic training and evaluation pipeline for Unitree G1 on a single RTX A6000, resampled LAFAN1 walk/run motions to 50 Hz, and jointly short-trained the world model and tracking policy for 201 iterations. Cross-machine reloads reproduce the same result: the policy still terminates at 0.90 s in the opening stance, so full tracking is not yet reproduced.</span><span lang="zh-CN">基于官方实现，在单卡 RTX A6000 上搭建 Unitree G1 仿真训练与评测流程，将 LAFAN1 走路、跑步动作转为 50 Hz，完成世界模型与跟踪策略 201 次迭代联合短训。跨机器重新加载评测结果一致：策略在起始站姿 0.90 秒处提前终止，完整跟踪尚未复现。</span></p>
+<p class="stack">MuJoCo Warp · PyTorch · Unitree G1 · LAFAN1</p>
+<p class="links"><a class="link-btn" href="https://github.com/keyao0121/supermimic-repro"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a></p>
+</div>
+</div>
+<div class="project">
+<div class="project-body">
 <div class="project-head"><h3><span lang="en">Risk-aware IL/RL Adaptive Scheduler</span><span lang="zh-CN">风险感知的 IL/RL 自适应调度</span></h3><span class="status"><span lang="en">Ongoing</span><span lang="zh-CN">进行中</span></span></div>
 <p class="desc"><span lang="en">Exploring uncertainty estimates and gradient conflict to allocate training signals between imitation and reinforcement learning.</span><span lang="zh-CN">探索利用不确定性估计与梯度冲突，动态分配模仿学习和强化学习的训练信号。</span></p>
 <p class="stack">Imitation Learning · Reinforcement Learning · Robot Learning</p>
