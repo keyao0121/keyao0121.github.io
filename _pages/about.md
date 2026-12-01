@@ -94,7 +94,7 @@ redirect_from:
 <div class="project-head"><h3><span lang="en">SuperMimic Humanoid Motion Tracking Reproduction</span><span lang="zh-CN">SuperMimic 人形机器人运动跟踪复现</span></h3><span class="date">11 / 2026</span></div>
 <p class="desc"><span lang="en">Trained a world model and tracking policy from scratch for Unitree G1 on a single RTX A6000. In MuJoCo, the same policy tracked two 50 Hz LAFAN1 sequences from the first frame to the last, walking for 261.30 s and running for 237.80 s.</span><span lang="zh-CN">在单张 RTX A6000 上从头联合训练 Unitree G1 的世界模型与运动跟踪策略。在 MuJoCo 仿真中，同一策略从首帧连续跟踪两条 50 Hz 的 LAFAN1 参考动作，完成 261.30 秒走路和 237.80 秒跑步。</span></p>
 <p class="stack">MuJoCo Warp · PyTorch · Unitree G1 · LAFAN1</p>
-<p class="links"><a class="link-btn" href="https://github.com/keyao0121/supermimic-repro"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a><a class="link-btn" href="https://github.com/keyao0121/supermimic-repro/releases/tag/g1-gait-9350"><i class="fas fa-circle-play" aria-hidden="true"></i><span lang="en">Full recordings</span><span lang="zh-CN">完整录像</span></a></p>
+<p class="links"><a class="link-btn" href="https://github.com/keyao0121/supermimic-repro"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a><a class="link-btn" href="https://github.com/keyao0121/supermimic-repro/releases/tag/g1-walk-run-9350"><i class="fas fa-circle-play" aria-hidden="true"></i><span lang="en">Full recordings</span><span lang="zh-CN">完整录像</span></a></p>
 </div>
 </div>
 <div class="project">
