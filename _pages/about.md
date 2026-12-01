@@ -89,12 +89,12 @@ redirect_from:
 <p class="links"><a class="link-btn" href="https://github.com/keyao0121/visual-diffusion-policy"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a></p>
 </div>
 </div>
-<div class="project">
-<div class="project-body">
+<div class="project has-media" id="supermimic">
+<div class="project-media"><video class="full-frame" autoplay muted loop playsinline preload="metadata" width="800" height="322" aria-label="Unitree G1 walking on the left and running on the right in MuJoCo" poster="/images/supermimic-g1-poster.jpg" src="/images/supermimic-g1-demo.mp4"></video><p class="media-note"><span lang="en">MuJoCo simulation · Walk (left), run (right) · 1× speed</span><span lang="zh-CN">MuJoCo 仿真 · 左侧走路，右侧跑步 · 原速播放</span></p></div><div class="project-body">
 <div class="project-head"><h3><span lang="en">SuperMimic Humanoid Motion Tracking Reproduction</span><span lang="zh-CN">SuperMimic 人形机器人运动跟踪复现</span></h3><span class="date">11 / 2026</span></div>
-<p class="desc"><span lang="en">Set up the official SuperMimic training and evaluation pipeline for Unitree G1 on a single RTX A6000, resampled LAFAN1 walk/run motions to 50 Hz, and jointly short-trained the world model and tracking policy for 201 iterations. Cross-machine reloads reproduce the same result: the policy still terminates at 0.90 s in the opening stance, so full tracking is not yet reproduced.</span><span lang="zh-CN">基于官方实现，在单卡 RTX A6000 上搭建 Unitree G1 仿真训练与评测流程，将 LAFAN1 走路、跑步动作转为 50 Hz，完成世界模型与跟踪策略 201 次迭代联合短训。跨机器重新加载评测结果一致：策略在起始站姿 0.90 秒处提前终止，完整跟踪尚未复现。</span></p>
+<p class="desc"><span lang="en">Trained a world model and tracking policy from scratch for Unitree G1 on a single RTX A6000. In MuJoCo, the same policy tracked two 50 Hz LAFAN1 sequences from the first frame to the last, walking for 261.30 s and running for 237.80 s.</span><span lang="zh-CN">在单张 RTX A6000 上从头联合训练 Unitree G1 的世界模型与运动跟踪策略。在 MuJoCo 仿真中，同一策略从首帧连续跟踪两条 50 Hz 的 LAFAN1 参考动作，完成 261.30 秒走路和 237.80 秒跑步。</span></p>
 <p class="stack">MuJoCo Warp · PyTorch · Unitree G1 · LAFAN1</p>
-<p class="links"><a class="link-btn" href="https://github.com/keyao0121/supermimic-repro"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a></p>
+<p class="links"><a class="link-btn" href="https://github.com/keyao0121/supermimic-repro"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a><a class="link-btn" href="https://github.com/keyao0121/supermimic-repro/releases/tag/g1-gait-9350"><i class="fas fa-circle-play" aria-hidden="true"></i><span lang="en">Full recordings</span><span lang="zh-CN">完整录像</span></a></p>
 </div>
 </div>
 <div class="project">
