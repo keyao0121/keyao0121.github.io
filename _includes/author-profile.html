@@ -39,7 +39,8 @@
       {% if author.email %}
         <li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].email_label | default: "Email" }}</a></li>
       {% endif %}
-      <li><a href="{{ '/assets/keyao-xu-cv.pdf' | relative_url }}" hreflang="zh-CN" type="application/pdf"><i class="fas fa-fw fa-file-pdf icon-pad-right" aria-hidden="true"></i>简历 / CV (PDF)</a></li>
+      <li><a href="{{ '/assets/keyao-xu-cv.pdf' | relative_url }}" hreflang="zh-CN" type="application/pdf"><i class="fas fa-fw fa-file-pdf icon-pad-right" aria-hidden="true"></i>中文简历 (PDF)</a></li>
+      <li><a href="{{ '/assets/keyao-xu-cv-en.pdf' | relative_url }}" hreflang="en" type="application/pdf"><i class="fas fa-fw fa-file-pdf icon-pad-right" aria-hidden="true"></i>English CV (PDF)</a></li>
 
       <!-- Font Awesome and Academicons icons / Academic websites -->
       {% if author.academia %}
