@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Keyao Xu"
 title_separator          : "-"
 name                     : &name "Keyao Xu"
-description              : &description "Keyao Xu — M.Sc. student in mathematics at Nankai University, working on world models and robot learning."   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Keyao Xu — M.Sc. student in mathematics at Nankai University, working on LLM data pipelines, math reasoning, and VLM agents."   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://keyao0121.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -26,11 +26,11 @@ author:
   avatar           : "profile.jpg"
   name             : "Keyao Xu"
   pronouns         : # example: "she/her"  
-  bio              : '<span lang="en">M.Sc. Student in Mathematics</span><span lang="zh-CN">数学硕士研究生</span>'
+  bio              : '<span lang="en">M.Sc. Student in Mathematics · LLM Data &amp; Reasoning</span><span lang="zh-CN">数学硕士研究生 · 大模型数据与推理</span>'
   location         : '<span lang="en">Tianjin, China</span><span lang="zh-CN">中国 · 天津</span>'
   employer         : '<span lang="en">Nankai University</span><span lang="zh-CN">南开大学</span>'
   uri              : # URL
-  position         : '<span lang="en">Research Intern, Tianjin University EBL</span><span lang="zh-CN">具身智能研究实习生 · 天津大学 EBL</span>'
+  position         : '<span lang="en">VLM Agent Research Intern, Tianjin University EBL</span><span lang="zh-CN">VLM Agent 研究实习生 · 天津大学 EBL</span>'
   email            : "mathkeyao@163.com" 
 
   # Academic websites
